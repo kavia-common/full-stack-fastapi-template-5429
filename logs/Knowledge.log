@@ -2184,3 +2184,438 @@
 2025-10-09 10:58:10,405 - Knowledge - INFO - Updating org costs, total cost: 0.0327784
 2025-10-09 10:58:10,809 - Knowledge - INFO - Saving knowledge to Redis...
 2025-10-09 10:58:10,943 - Knowledge - INFO - Knowledge saved to Redis successfully
+2025-10-09 11:08:58,941 - Knowledge - INFO - Redis support added with prefix knowledge:b8083df:
+2025-10-09 11:08:59,442 - Knowledge - INFO - load persisted knowledge: begin
+2025-10-09 11:09:00,955 - Knowledge - INFO - Persisted knowledge files in /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/.knowledge have been renamed to use .json
+2025-10-09 11:09:01,086 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:01,165 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:01,250 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/provider.tsx
+2025-10-09 11:09:01,341 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:01,467 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:01,543 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/UserSettings/ChangePassword.tsx
+2025-10-09 11:09:01,638 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:01,721 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:01,799 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/ApiRequestOptions.ts
+2025-10-09 11:09:01,892 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:02,014 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:02,113 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/scripts/format.sh
+2025-10-09 11:09:02,195 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:02,304 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:02,418 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/deployment.md
+2025-10-09 11:09:02,512 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:02,598 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:02,713 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tsconfig.node.json
+2025-10-09 11:09:02,837 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:02,958 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:03,071 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/test.sh
+2025-10-09 11:09:03,178 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:03,308 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:03,396 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/vite.config.ts
+2025-10-09 11:09:03,751 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:03,888 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:04,014 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/build.sh
+2025-10-09 11:09:04,143 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:04,224 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:04,334 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/_layout/index.tsx
+2025-10-09 11:09:04,468 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:04,586 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:04,699 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/main.tsx
+2025-10-09 11:09:04,786 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:04,906 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:04,985 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Admin/AddUser.tsx
+2025-10-09 11:09:05,075 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:05,207 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:05,330 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/test-local.sh
+2025-10-09 11:09:05,462 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:05,554 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:05,655 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/openapi-ts.config.ts
+2025-10-09 11:09:05,767 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:05,862 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:05,992 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/login.spec.ts
+2025-10-09 11:09:06,093 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:06,213 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:06,323 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/api/routes/test_private.py
+2025-10-09 11:09:06,455 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:06,528 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:06,609 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/UserMenu.tsx
+2025-10-09 11:09:06,719 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:06,824 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:06,909 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/README.md
+2025-10-09 11:09:06,996 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:07,111 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:07,242 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/close-button.tsx
+2025-10-09 11:09:07,330 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:07,454 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:07,554 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/tests_pre_start.py
+2025-10-09 11:09:07,654 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:07,746 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:07,835 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/radio.tsx
+2025-10-09 11:09:07,952 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:08,030 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:08,131 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/checkbox.tsx
+2025-10-09 11:09:08,246 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:08,336 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:08,426 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/alembic/versions/d98dd8ec85a3_edit_replace_id_integers_in_all_models_.py
+2025-10-09 11:09:08,520 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:08,604 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:08,705 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/config.ts
+2025-10-09 11:09:08,813 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:08,900 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:08,981 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/core/db.py
+2025-10-09 11:09:09,099 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:09,174 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:09,296 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/scripts/prestart.sh
+2025-10-09 11:09:09,392 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:09,516 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:09,618 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/link-button.tsx
+2025-10-09 11:09:09,718 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:09,848 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:09,964 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/README.md
+2025-10-09 11:09:10,086 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:10,213 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:10,301 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/main.py
+2025-10-09 11:09:10,419 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:10,541 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:10,625 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/crud.py
+2025-10-09 11:09:10,732 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:10,831 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:10,914 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tsconfig.json
+2025-10-09 11:09:11,001 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:11,100 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:11,223 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/core/config.py
+2025-10-09 11:09:11,312 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:11,438 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:11,525 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/user-settings.spec.ts
+2025-10-09 11:09:11,618 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:11,710 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:11,794 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/utils.ts
+2025-10-09 11:09:11,883 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:11,999 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:12,109 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/SidebarItems.tsx
+2025-10-09 11:09:12,207 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:12,331 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:12,464 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/UserSettings/UserInformation.tsx
+2025-10-09 11:09:12,567 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:12,649 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:12,762 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/alembic.ini
+2025-10-09 11:09:12,879 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:12,954 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:13,083 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/models.py
+2025-10-09 11:09:13,205 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:13,324 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:13,445 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routeTree.gen.ts
+2025-10-09 11:09:13,557 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:13,670 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:13,793 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/reset-password.spec.ts
+2025-10-09 11:09:13,913 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:13,997 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:14,096 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/api/routes/test_login.py
+2025-10-09 11:09:14,222 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:14,312 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:14,399 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Admin/DeleteUser.tsx
+2025-10-09 11:09:14,490 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:14,567 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:14,678 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/copier.yml
+2025-10-09 11:09:14,776 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:14,883 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:15,021 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/sign-up.spec.ts
+2025-10-09 11:09:15,137 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:15,241 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:15,323 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/_layout/items.tsx
+2025-10-09 11:09:15,430 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:15,733 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:15,817 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/development.md
+2025-10-09 11:09:15,937 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:16,030 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:16,123 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/CancelablePromise.ts
+2025-10-09 11:09:16,226 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:16,353 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:16,471 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/Navbar.tsx
+2025-10-09 11:09:16,564 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:16,653 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:16,762 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/drawer.tsx
+2025-10-09 11:09:16,848 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:16,965 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:17,061 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tsconfig.build.json
+2025-10-09 11:09:17,169 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:17,282 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:17,397 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/menu.tsx
+2025-10-09 11:09:17,516 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:17,633 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:17,719 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/routes/items.py
+2025-10-09 11:09:17,801 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:17,916 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:18,003 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/recover-password.tsx
+2025-10-09 11:09:18,137 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:18,220 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:18,340 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/signup.tsx
+2025-10-09 11:09:18,429 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:18,542 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:18,611 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/skeleton.tsx
+2025-10-09 11:09:18,713 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:18,781 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:18,883 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/ApiResult.ts
+2025-10-09 11:09:18,992 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:19,084 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:19,187 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/index.html
+2025-10-09 11:09:19,295 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:19,391 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:19,487 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/routes/users.py
+2025-10-09 11:09:19,614 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:19,708 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:19,779 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/Sidebar.tsx
+2025-10-09 11:09:19,908 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:20,001 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:20,104 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/request.ts
+2025-10-09 11:09:20,235 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:20,317 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:20,434 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/types.gen.ts
+2025-10-09 11:09:20,551 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:20,634 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:20,745 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/__root.tsx
+2025-10-09 11:09:20,856 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:20,959 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:21,064 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/release-notes.md
+2025-10-09 11:09:21,159 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:21,282 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:21,391 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/theme.tsx
+2025-10-09 11:09:21,492 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:21,574 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:21,710 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/color-mode.tsx
+2025-10-09 11:09:21,805 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:21,889 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:21,996 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/conftest.py
+2025-10-09 11:09:22,092 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:22,182 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:22,315 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Items/EditItem.tsx
+2025-10-09 11:09:22,445 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:22,536 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:22,633 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/core/security.py
+2025-10-09 11:09:22,749 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:22,864 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:22,984 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/scripts/lint.sh
+2025-10-09 11:09:23,097 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:23,172 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:23,258 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/scripts/test_backend_pre_start.py
+2025-10-09 11:09:23,389 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:23,505 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:23,585 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/utils/utils.py
+2025-10-09 11:09:23,740 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:23,853 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:23,963 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/routes/login.py
+2025-10-09 11:09:24,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:24,194 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:24,305 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/_layout.tsx
+2025-10-09 11:09:24,421 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:24,540 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:24,656 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Items/AddItem.tsx
+2025-10-09 11:09:24,772 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:24,851 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:24,953 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/pyproject.toml
+2025-10-09 11:09:25,081 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:25,170 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:25,258 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/index.ts
+2025-10-09 11:09:25,350 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:25,494 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:25,585 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/hooks/useCustomToast.ts
+2025-10-09 11:09:25,676 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:25,783 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:25,892 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/initial_data.py
+2025-10-09 11:09:26,021 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:26,119 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:26,220 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/_layout/settings.tsx
+2025-10-09 11:09:26,344 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:26,464 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:26,581 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/button.tsx
+2025-10-09 11:09:26,685 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:26,780 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:26,865 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/backend_pre_start.py
+2025-10-09 11:09:26,972 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:27,056 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:27,220 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/alembic/versions/e2412789c190_initialize_models.py
+2025-10-09 11:09:27,335 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:27,424 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:27,517 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/docker-compose.override.yml
+2025-10-09 11:09:27,627 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:27,742 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:27,856 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/scripts/test_test_pre_start.py
+2025-10-09 11:09:27,943 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:28,028 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:28,132 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/_layout/admin.tsx
+2025-10-09 11:09:28,252 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:28,369 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:28,494 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/routes/utils.py
+2025-10-09 11:09:28,592 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:28,677 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:28,755 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/field.tsx
+2025-10-09 11:09:28,866 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:28,989 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:29,082 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/ApiError.ts
+2025-10-09 11:09:29,179 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:29,315 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:29,408 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/ItemActionsMenu.tsx
+2025-10-09 11:09:29,547 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:29,626 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:29,744 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/scripts/tests-start.sh
+2025-10-09 11:09:29,865 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:29,951 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:30,034 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/utils/user.ts
+2025-10-09 11:09:30,160 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:30,250 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:30,338 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/UserActionsMenu.tsx
+2025-10-09 11:09:30,468 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:30,543 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:30,651 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/dialog.tsx
+2025-10-09 11:09:30,769 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:30,854 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:30,955 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/password-input.tsx
+2025-10-09 11:09:31,065 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:31,147 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:31,258 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Admin/EditUser.tsx
+2025-10-09 11:09:31,368 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:31,450 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:31,566 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/schemas.gen.ts
+2025-10-09 11:09:31,672 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:31,776 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:31,869 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/deploy.sh
+2025-10-09 11:09:31,977 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:32,069 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:32,173 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/README.md
+2025-10-09 11:09:32,268 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:32,383 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:32,482 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/login.tsx
+2025-10-09 11:09:32,583 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:32,676 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:32,762 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/build-push.sh
+2025-10-09 11:09:32,864 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:32,967 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:33,074 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/hooks/useAuth.ts
+2025-10-09 11:09:33,189 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:33,289 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:33,416 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Common/NotFound.tsx
+2025-10-09 11:09:33,536 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:33,645 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:33,758 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/core/OpenAPI.ts
+2025-10-09 11:09:33,854 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:33,940 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:34,041 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/main.py
+2025-10-09 11:09:34,139 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:34,227 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:34,326 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/client/sdk.gen.ts
+2025-10-09 11:09:34,457 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:34,546 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:34,624 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Pending/PendingItems.tsx
+2025-10-09 11:09:34,721 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:34,845 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:34,934 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/deps.py
+2025-10-09 11:09:35,037 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:35,134 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:35,216 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/api/routes/private.py
+2025-10-09 11:09:35,339 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:35,417 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:35,511 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/utils/mailcatcher.ts
+2025-10-09 11:09:35,592 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:35,692 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:35,792 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Pending/PendingUsers.tsx
+2025-10-09 11:09:35,907 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:35,993 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:36,109 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/UserSettings/DeleteConfirmation.tsx
+2025-10-09 11:09:36,228 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:36,334 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:36,432 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/alembic/env.py
+2025-10-09 11:09:36,516 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:36,633 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:36,719 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/playwright.config.ts
+2025-10-09 11:09:36,834 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:36,951 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:37,025 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/docker-compose.yml
+2025-10-09 11:09:37,133 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:37,213 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:37,312 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/vite-env.d.ts
+2025-10-09 11:09:37,417 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:37,522 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:37,618 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/crud/test_user.py
+2025-10-09 11:09:37,711 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:37,846 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:37,922 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/package.json
+2025-10-09 11:09:38,029 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:38,157 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:38,243 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/api/routes/test_items.py
+2025-10-09 11:09:38,335 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:38,453 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:38,576 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/utils/privateApi.ts
+2025-10-09 11:09:38,689 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:38,792 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:38,880 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/Items/DeleteItem.tsx
+2025-10-09 11:09:38,995 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:39,082 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:39,203 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/api/routes/test_users.py
+2025-10-09 11:09:39,321 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:39,415 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:39,507 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/biome.json
+2025-10-09 11:09:39,604 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:39,710 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:39,821 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/alembic/versions/1a31ce608336_add_cascade_delete_relationships.py
+2025-10-09 11:09:39,933 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:40,022 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:40,100 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/UserSettings/Appearance.tsx
+2025-10-09 11:09:40,238 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:40,336 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:40,428 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/UserSettings/DeleteAccount.tsx
+2025-10-09 11:09:40,527 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:40,601 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:40,726 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/auth.setup.ts
+2025-10-09 11:09:40,839 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:40,956 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:41,085 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/scripts/test.sh
+2025-10-09 11:09:41,165 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:41,279 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:41,364 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/alembic/versions/9c0a54914c78_add_max_length_for_string_varchar_.py
+2025-10-09 11:09:41,475 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:41,583 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:41,672 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/toaster.tsx
+2025-10-09 11:09:41,754 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:41,850 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:41,938 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/routes/reset-password.tsx
+2025-10-09 11:09:42,041 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:42,137 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:42,249 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/scripts/generate-client.sh
+2025-10-09 11:09:42,362 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:42,480 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:42,579 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/tests/utils/random.ts
+2025-10-09 11:09:42,705 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:42,801 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:42,903 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/SECURITY.md
+2025-10-09 11:09:43,002 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:43,093 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:43,219 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/pagination.tsx
+2025-10-09 11:09:43,332 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:43,415 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:43,508 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/utils/item.py
+2025-10-09 11:09:43,627 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:43,719 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:43,804 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/theme/button.recipe.ts
+2025-10-09 11:09:43,893 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:43,986 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:44,117 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/hooks/post_gen_project.py
+2025-10-09 11:09:44,206 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:44,328 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:44,401 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/frontend/src/components/ui/input-group.tsx
+2025-10-09 11:09:44,488 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:44,585 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:44,674 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/tests/utils/user.py
+2025-10-09 11:09:44,802 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:44,886 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:44,999 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/docker-compose.traefik.yml
+2025-10-09 11:09:45,106 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/full-stack-fastapi-template-5429.git:kavia-master
+2025-10-09 11:09:45,201 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7fbaaaad5e50>
+2025-10-09 11:09:45,324 - Knowledge - INFO - process ingested knowledge for /app/data/kaviademo4200/5429/b8083df/full-stack-fastapi-template-5429/backend/app/utils.py
+2025-10-09 11:09:45,419 - Knowledge - INFO - load persisted knowledge: end
+2025-10-09 11:09:45,512 - Knowledge - INFO - load persisted docinfo: begin
+2025-10-09 11:09:45,628 - Knowledge - INFO - load persisted docinfo: end
+2025-10-09 11:09:45,907 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-10-09 11:09:46,021 - Knowledge - INFO - knowledge worker kw1 start
+2025-10-09 11:09:46,104 - Knowledge - INFO - Knowledge creation complete
+2025-10-09 11:09:46,215 - Knowledge - INFO - Updating org costs, total cost: 0
+2025-10-09 11:09:47,035 - Knowledge - INFO - Saving knowledge to Redis...
+2025-10-09 11:09:47,185 - Knowledge - INFO - Knowledge saved to Redis successfully
